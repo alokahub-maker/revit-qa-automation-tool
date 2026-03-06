@@ -1,0 +1,25 @@
+{
+  "name": "Project Alpha - Structural Model",
+  "project_code": "PA-2024-001",
+  "columns": [
+    {"id": "C001", "tag": "C-A1", "level": "L1", "height": 3000},
+    {"id": "C002", "tag": "C-B1", "level": "L1", "height": 3000},
+    {"id": "C003", "tag": "", "level": "L1", "height": 3000},
+    {"id": "C004", "tag": "C-D1", "level": "L2", "height": 3200},
+    {"id": "C005", "tag": null, "level": "L2", "height": 3200}
+  ],
+  "slabs": [
+    {"id": "S001", "thickness": 200, "level": "L1", "area": 120.5},
+    {"id": "S002", "thickness": 150, "level": "L1", "area": 98.2},
+    {"id": "S003", "thickness": 300, "level": "L2", "area": 115.0},
+    {"id": "S004", "thickness": 100, "level": "L1", "area": 45.0},
+    {"id": "S005", "thickness": 250, "level": "L3", "area": 110.5}
+  ],
+  "sheets": [
+    {"id": "SH001", "name": "Ground Floor Plan", "number": "S-101", "revision": "Rev 1"},
+    {"id": "SH002", "name": "First Floor Plan", "number": "S-102", "revision": "Rev 2"},
+    {"id": "SH003", "name": "Second Floor Plan", "number": "S-103", "revision": "Rev 2"},
+    {"id": "SH004", "name": "Roof Plan", "number": "S-104", "revision": null},
+    {"id": "SH005", "name": "Foundation Plan", "number": "S-100", "revision": ""}
+  ]
+}

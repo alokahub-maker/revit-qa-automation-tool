@@ -1,0 +1,17 @@
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+*.so
+*.egg
+*.egg-info/
+dist/
+build/
+*.log
+qa_report_*.csv
+qa_report_*.txt
+qa_report_*.pdf
+.env
+.venv/
+venv/
